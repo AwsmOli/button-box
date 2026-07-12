@@ -18,14 +18,30 @@ An earlier draft of the [Vantage Wheel](https://github.com/AwsmOli/vantage-wheel
 - SparkFun Pro Micro (ATmega32U4) running the HID joystick stack
 - 3D printed enclosure (PLA), designed in the included STEP files
 
-## Building
+## Building & Flashing
+
+Requires [PlatformIO](https://platformio.org/) (CLI or the VS Code extension) and the [Arduino Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary) installed under `~/Documents/Arduino/libraries` (referenced via `lib_extra_dirs` in `platformio.ini`).
 
 ```bash
-pio run              # build
-pio run --target upload
+pio run                    # build
+pio run --target upload    # flash over USB
+pio device monitor -b 9600 # serial monitor (button/encoder debug prints)
 ```
 
-Requires the [Arduino Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary) available via `lib_extra_dirs` (see `platformio.ini`).
+The board target is `sparkfun_promicro16` (SparkFun Pro Micro, ATmega32U4) — see `platformio.ini`.
+
+### Pin Configuration
+
+| Signal | Pins |
+|---|---|
+| NeoTrellis (I2C) | SDA/SCL, board default — left board `0x2E`, right board `0x2F` |
+| Panel buttons (SW 1–4) | 18, 19, 20, 21 (`INPUT_PULLUP`) |
+| Encoder 1 — CLK / DT / SW | 15 / 1 / 0 |
+| Encoder 2 — CLK / DT / SW | 4 / 5 / 6 |
+| Encoder 3 — CLK / DT / SW | 7 / 8 / 9 |
+| Encoder 4 — CLK / DT / SW | 14 / 16 / 10 |
+
+Pins are defined at the top of `src/buttonbox.ino` (`encoder_clk_pins`, `encoder_dt_pins`, `encoder_btn_pins`, `SW_1`–`SW_4`) if they need to change for a different wiring layout.
 
 ## Design Files
 
