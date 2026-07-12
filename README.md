@@ -9,7 +9,7 @@ A DIY sim racing button box — a PlatformIO/Arduino project that shows up to th
 - **`src/buttonbox.ino`** — firmware for the button box. Drives a 4×8 [Adafruit NeoTrellis](https://www.adafruit.com/product/3954) key matrix (32 illuminated buttons) plus 4 rotary encoders with debounced push-switches, and exposes everything as HID gamepad buttons via the [Arduino Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary). Buttons are grouped and color-coded by function (in-car, pit stop, chat, seat, chief, box control), with a proper encoder state machine (full-detent rotation detection) and debounced button/encoder reads.
 - **`3d print/`** — STEP files for the enclosure: back plate, face plate, mount face, and a Neotalis-specific backplate.
 
-The companion [Vantage Wheel](https://github.com/AwsmOli/vantage-wheel) wheel base sketch used to live in this repo but now has its own.
+An earlier draft of the [Vantage Wheel](https://github.com/AwsmOli/vantage-wheel) sketch used to live in this repo; it's now split out into its own independent project.
 
 ## Hardware
 
