@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+
+# Google Cloud / Firebase service account key — never commit
+website-1713950935484-262332867a89.json
