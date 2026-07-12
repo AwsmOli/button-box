@@ -2,7 +2,7 @@
 
 A DIY sim racing button box — a PlatformIO/Arduino project that shows up to the PC as a plain USB gamepad, no special drivers required.
 
-> Status: early idea, not fleshed out yet. This repo holds the working prototype firmware and CAD files so far.
+> Status: prototype firmware and enclosure CAD exist and work. The project isn't fully built, wired, or documented yet — no build guide, wiring diagram, or full BOM.
 
 ## What's here
 
@@ -26,10 +26,6 @@ pio run --target upload
 ```
 
 Requires the [Arduino Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary) available via `lib_extra_dirs` (see `platformio.ini`).
-
-## Status
-
-Prototype firmware and enclosure design exist, but the project isn't fully built, wired, or documented yet. No build guide, wiring diagram, or full BOM yet — that's the next step.
 
 ## License
 
