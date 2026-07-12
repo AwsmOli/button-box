@@ -27,6 +27,10 @@ pio run --target upload
 
 Requires the [Arduino Joystick Library](https://github.com/MHeironimus/ArduinoJoystickLibrary) available via `lib_extra_dirs` (see `platformio.ini`).
 
+## Design Files
+
+- [CAD model (Onshape)](https://cad.onshape.com/documents/05c8dea166e61a5bd338e681/w/9b249b2661dc7c3190149073/e/6085fb5984376436df2593fb) — the enclosure, in progress
+
 ## License
 
 MIT
