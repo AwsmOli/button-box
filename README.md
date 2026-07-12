@@ -2,7 +2,7 @@
 
 A DIY sim racing button box — a PlatformIO/Arduino project that shows up to the PC as a plain USB gamepad, no special drivers required.
 
-> Status: prototype firmware and enclosure CAD exist and work. The project isn't fully built, wired, or documented yet — no build guide, wiring diagram, or full BOM.
+> Status: done, built, and in daily use. Only item left on the wish list is an on/off switch.
 
 ## What's here
 
@@ -45,7 +45,11 @@ Pins are defined at the top of `src/buttonbox.ino` (`encoder_clk_pins`, `encoder
 
 ## Design Files
 
-- [CAD model (Onshape)](https://cad.onshape.com/documents/05c8dea166e61a5bd338e681/w/9b249b2661dc7c3190149073/e/6085fb5984376436df2593fb) — the enclosure, in progress
+- [CAD model (Onshape)](https://cad.onshape.com/documents/05c8dea166e61a5bd338e681/w/9b249b2661dc7c3190149073/e/6085fb5984376436df2593fb) — the enclosure
+
+## Future Ideas
+
+- On/off switch — currently the only thing left on the wish list
 
 ## License
 
